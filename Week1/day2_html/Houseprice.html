@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Predictor</title>
+</head>
+<body>
+    <h1>House Price Prediction System</h1>
+    <p>Enter house details below to estimate the price.</p>
+    <form action="/action" method="POST">
+        <div>
+            <label for="area">Area (in sq ft) :</label>
+            <input type="number" id="area" name="area" placeholder="House Area" min="1" required />
+        </div>
+        <div>
+            <label for="rooms">Number of Bedrooms :</label>
+            <input type="number" id="rooms" name="rooms" placeholder="Enter number of rooms" min="1" required />
+        </div>
+        <div>
+            <label for="location">Location :</label>
+            <input type="text" id="location" placeholder="Enter Location of House" name="location"  required />
+        </div>
+        <button>Predict Price</button>
+    </form>
+</body>
+</html>
